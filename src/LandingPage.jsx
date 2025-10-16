@@ -47,12 +47,12 @@ export default function LandingPage({ onOpen }) {
       <section className="flex-1 flex flex-col items-center justify-center text-center px-6 pb-20 relative z-10">
         <div className="max-w-4xl">
           <h1 className="text-5xl md:text-7xl lg:text-8xl font-bold text-foreground mb-6 tracking-tighter leading-[0.95]">
-            Easy Invoicing,
+            Craft Bills,
             <br />
-            <span className="text-foreground/70">Zero Stress</span>
+            <span className="text-foreground/70">Effortlessly</span>
           </h1>
           <p className="text-base md:text-lg text-foreground/50 mb-10 max-w-xl mx-auto font-light tracking-wide">
-            Smart invoice generator that takes care of your business finances.
+            Professional bill generator with live preview and PDF export.
           </p>
           <Button
             variant="outline"
